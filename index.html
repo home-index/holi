@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Holi Celebration & Wishes</title>
+    <style>
+        /* Modern, stylish, professional CSS */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #ff6b6b, #ffd93d, #4ecdc4); /* Vibrant Holi-inspired gradient */
+            color: #333;
+            overflow-x: hidden;
+            animation: bg-animation 10s infinite alternate;
+        }
+
+        @keyframes bg-animation {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 100% 50%; }
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: url('https://i.natgeofe.com/k/fd76b3e6-1302-4366-8b0a-8c9742ffc275/holi-women-with-hands-up.jpg?wp=1&w=1084.125&h=609') no-repeat center/cover; /* Realistic Holi background */
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff6b6b;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 15px 0;
+            padding: 15px;
+            background: linear-gradient(135deg, #ffd93d, #ff6b6b);
+            border-radius: 10px;
+            color: white;
+            font-size: 1.2em;
+            text-align: center;
+            animation: slideIn 1s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        li:nth-child(1) { animation-delay: 0.2s; }
+        li:nth-child(2) { animation-delay: 0.4s; }
+        li:nth-child(3) { animation-delay: 0.6s; }
+        li:nth-child(4) { animation-delay: 0.8s; }
+        li:nth-child(5) { animation-delay: 1s; }
+
+        .robot-section {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .robot-section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            animation: robotDance 2s infinite alternate;
+        }
+
+        @keyframes robotDance {
+            0% { transform: rotate(-5deg); }
+            100% { transform: rotate(5deg); }
+        }
+
+        .images-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px auto;
+            max-width: 1200px;
+        }
+
+        .images-gallery img {
+            width: 300px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .images-gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            section { padding: 10px; }
+            .images-gallery img { width: 100%; }
+        }
+
+        /* Canvas for confetti animation */
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Happy Holi Celebration! 💐🎉</h1>
+        <p>Experience the vibrant colors of Holi in a modern, robotic twist!</p>
+    </header>
+
+    <section id="english-wishes">
+        <h2>English Holi Wishes</h2>
+        <ul>
+            <li>Happy Holi! May the colors of Holi fill your life with happiness and joy.</li>
+            <li>Wishing you a vibrant and joyous Holi filled with love and laughter.</li>
+            <li>May this Holi bring you good luck, prosperity, and endless happiness.</li>
+            <li>Celebrate Holi with bright colors and sweet moments.</li>
+            <li>Happy Holi to you and your family!</li>
+        </ul>
+    </section>
+
+    <section id="russian-wishes">
+        <h2>Russian Holi Wishes</h2>
+        <ul>
+            <li>С праздником Холи! Пусть цвета Холи наполнят вашу жизнь счастьем и радостью.</li>
+            <li>Желаю вам яркого и радостного Холи, наполненного любовью и смехом.</li>
+            <li>Пусть этот Холи принесет вам удачу, процветание и бесконечное счастье.</li>
+            <li>Празднуйте Холи с яркими цветами и сладкими моментами.</li>
+            <li>С праздником Холи вам и вашей семье!</li>
+        </ul>
+    </section>
+
+    <div class="robot-section">
+        <h2>Robotic Holi Fun</h2>
+        <img src="https://d3stdg5so273ei.cloudfront.net/Kulfi13/2023-03-30/696569/1400xAUTO/P5-Kulfi13.jpg" alt="Futuristic Robot Celebrating Holi">
+    </div>
+
+    <div class="images-gallery">
+        <img src="https://th-thumbnailer.cdn-si-edu.com/RvwNmwnUJuCfJFQTifEJPSChWUk=/750x500/filters:focal(1500x1000:1501x1001)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/31/88/3188710d-f00b-4c84-995c-12b34936e194/1-69d4eb16-9573-4f13-9d97-0c3ee4da6f92.jpeg" alt="Vibrant Holi Celebration 1">
+        <img src="https://www.aljazeera.com/wp-content/uploads/2025/03/AFP__20250313__372A3CQ__v1__HighRes__IndiaReligionHinduismFestivalHoli-1741936183.jpg?fit=1170%2C780&quality=80" alt="Vibrant Holi Celebration 2">
+        <img src="https://a-us.storyblok.com/f/1014415/1280x853/56b636cbc3/woman-celebrating-holi.jpeg" alt="Vibrant Holi Celebration 3">
+    </div>
+
+    <footer>
+        <p>Designed with love for Holi 2026 | Fully Responsive & Animated</p>
+    </footer>
+
+    <canvas id="confetti"></canvas>
+
+    <script>
+        // Simple confetti animation for eye-catching effect
+        const canvas = document.getElementById('confetti');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        const particles = [];
+        const colors = ['#ff6b6b', '#ffd93d', '#4ecdc4', '#ff9ff3', '#48dbfb'];
+
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                size: Math.random() * 5 + 2,
+                speedX: Math.random() * 3 - 1.5,
+                speedY: Math.random() * 3 - 1.5,
+                color: colors[Math.floor(Math.random() * colors.length)]
+            };
+        }
+
+        for (let i = 0; i < 200; i++) {
+            particles.push(createParticle());
+        }
+
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                ctx.fillStyle = p.color;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+
+                p.x += p.speedX;
+                p.y += p.speedY;
+
+                if (p.x > canvas.width || p.x < 0 || p.y > canvas.height || p.y < 0) {
+                    Object.assign(p, createParticle());
+                }
+            });
+            requestAnimationFrame(animate);
+        }
+
+        animate();
+    </script>
+</html>
